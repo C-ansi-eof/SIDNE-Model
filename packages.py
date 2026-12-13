@@ -11,13 +11,24 @@ def annualized(value,r,lifetime):
     lifetime = life to the technology in years
     
     '''
+    if lifetime <= 0:
+        raise ValueError("Lifetime must be positive")
+    if r == 0:
+        return value / lifetime
     AF=(1-(1+r)**(-lifetime))/r
 
     value=value/AF
 
     return value
 
-def LCOE(tech, data, name_file):
+def optimize_checked(network):
+    """Stop before reading capacities or duals from a failed solve."""
+    status, condition = network.optimize()
+    if (status, condition) != ("ok", "optimal"):
+        raise RuntimeError(f"Optimization failed: {status} ({condition})")
+
+
+def LCOE(tech, data, name_file=None):
 
      #Dictionary for cashflows
     res={"investment":[], "FOM":[], "VOM":[], "fuel":[], "carbon_cost":[], "tax":[], "generation":[]}
@@ -84,7 +95,8 @@ def LCOE(tech, data, name_file):
 
     df = pd.DataFrame(res_sum)
     df = df.set_index(df.columns[0])
-    df.to_csv(name_file+".csv")
+    if name_file is not None:
+        df.to_csv(name_file+".csv")
     #print(df)
 
     return df
