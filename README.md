@@ -74,7 +74,7 @@ The code (`SMR_multilink.ipynb`, `packages.py`) is released under the [MIT Licen
 
 Use the *Cite this repository* button on GitHub, or:
 
-> Olmos Alonso, C. (2025). *SIDNE: Spain Industry Decarbonisation with Nuclear Energy* [Computer software]. Bachelor's thesis, ETSII, Universidad Politécnica de Madrid. https://github.com/C-ansi-eof/SIDNE-Model
+> Olmos Alonso, C. (2025). *SIDNE: Spain Industry Decarbonisation with Nuclear Energy* [Computer software]. Bachelor's thesis, ETSII, Universidad Politécnica de Madrid. https://github.com/carlos-olmos/SIDNE-Model
 
 ## Acknowledgements
 

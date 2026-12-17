@@ -8,7 +8,7 @@ authors:
     affiliation: "ETSII, Universidad Politécnica de Madrid"
 date-released: 2025-06-01
 license: MIT
-repository-code: "https://github.com/C-ansi-eof/SIDNE-Model"
+repository-code: "https://github.com/carlos-olmos/SIDNE-Model"
 abstract: >-
   PyPSA model comparing small modular reactor and natural gas cogeneration
   for a Spanish chemical cluster (135 MWe, 294 MWth), and the carbon price
