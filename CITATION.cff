@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use SIDNE, please cite it as below."
+title: "SIDNE: Spain Industry Decarbonisation with Nuclear Energy"
+type: software
+authors:
+  - family-names: "Olmos Alonso"
+    given-names: "Carlos"
+    affiliation: "ETSII, Universidad Politécnica de Madrid"
+date-released: 2025-06-01
+license: MIT
+repository-code: "https://github.com/C-ansi-eof/SIDNE-Model"
+abstract: >-
+  PyPSA model comparing small modular reactor and natural gas cogeneration
+  for a Spanish chemical cluster (135 MWe, 294 MWth), and the carbon price
+  at which nuclear cogeneration becomes competitive.
+keywords:
+  - PyPSA
+  - small modular reactors
+  - cogeneration
+  - industrial decarbonisation
+  - carbon price
+references:
+  - type: thesis
+    title: "Potencial económico de los reactores modulares pequeños para descarbonizar la industria química en España"
+    authors:
+      - family-names: "Olmos Alonso"
+        given-names: "Carlos"
+    thesis-type: "Bachelor's thesis"
+    institution:
+      name: "Universidad Politécnica de Madrid"
+    year: 2025
