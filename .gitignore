@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+/HeatMap_Gas_capexMINI.png
+/CO2_shadow_vs_efficiency2.png
+.vscode/
